@@ -48,16 +48,38 @@ A threshold value of 500 is used.
 
 https://wokwi.com/projects/484752338990537729
 
-## 7. Testing Results
 
-| Sensor Reading | LED Status |
-|---|---|
-| 911 | OFF |
-| 344 | ON |
+## 7. Testing and Results
 
-The simulation was tested successfully under bright and dark conditions.
+The Automatic Street Light System was successfully tested using the Wokwi Simulator.
 
-## 8. Conclusion
+### Test Cases
+
+| Test Condition | LDR Sensor Value | LED Status |
+|---|---:|---|
+| Bright Environment | 953 | OFF |
+| Dark Environment | 13 | ON |
+
+### Observations
+
+- When the sensor value is above 500, the LED turns OFF.
+- When the sensor value is below 500, the LED turns ON.
+- Sensor readings are updated every 500 milliseconds.
+
+The simulation successfully demonstrates automatic street light control based on surrounding light intensity.
+
+## 8. Project Links
+
+**Wokwi Simulation:**
+
+https://wokwi.com/projects/484752338990537729
+
+**GitHub Repository:**
+
+https://github.com/Niveditha211106/upstartinterns_task1_sensors_actuator
+
+
+## 9. Conclusion
 
 The project successfully demonstrates sensor interfacing, analog input reading, conditional statements and automatic output control using Arduino Uno.
 
